@@ -1,0 +1,25 @@
+{
+  "packId": "duplicate-agent-workflows",
+  "version": "1.2.0",
+  "title": "Duplicate Agent Workflows",
+  "challenges": [
+    {
+      "slug": "triage-inbox",
+      "issue": "AOC-201",
+      "title": "Triage Inbox",
+      "difficulty": "warmup",
+      "summary": "First duplicate slug example.",
+      "productGoal": "A maintainer can see duplicate slugs rejected.",
+      "reviewFocus": ["duplicate detection"]
+    },
+    {
+      "slug": "triage-inbox",
+      "issue": "AOC-201",
+      "title": "Duplicate Triage Inbox",
+      "difficulty": "working",
+      "summary": "Second duplicate slug and issue example.",
+      "productGoal": "Invalid packs do not replace the active catalog.",
+      "reviewFocus": ["duplicate detection", "atomic updates"]
+    }
+  ]
+}

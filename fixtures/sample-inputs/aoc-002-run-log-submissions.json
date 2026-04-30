@@ -1,0 +1,69 @@
+{
+  "issue": "AOC-002",
+  "contract": "BenchmarkRun",
+  "validSubmissions": [
+    {
+      "engineerName": "engineer-alpha",
+      "challengeIssue": "AOC-001",
+      "pullRequestUrl": "https://github.com/example/agentsofcode/pull/101",
+      "status": "queued",
+      "notes": "First pass using the starter fixture contract."
+    },
+    {
+      "engineerName": "engineer-beta",
+      "challengeIssue": "AOC-002",
+      "pullRequestUrl": "https://github.com/example/agentsofcode/pull/102",
+      "status": "in_review",
+      "notes": ""
+    },
+    {
+      "engineerName": "engineer-gamma",
+      "challengeIssue": "AOC-003",
+      "pullRequestUrl": "https://github.com/example/agentsofcode/pull/103",
+      "status": "accepted",
+      "notes": "Accepted after CURe review and CI checks passed."
+    }
+  ],
+  "invalidSubmissions": [
+    {
+      "name": "missing-engineer-name",
+      "input": {
+        "engineerName": "",
+        "challengeIssue": "AOC-001",
+        "pullRequestUrl": "https://github.com/example/agentsofcode/pull/104",
+        "status": "queued",
+        "notes": "Engineer name is required."
+      },
+      "expectedErrors": {
+        "engineerName": "Engineer name is required."
+      }
+    },
+    {
+      "name": "invalid-pr-url",
+      "input": {
+        "engineerName": "engineer-delta",
+        "challengeIssue": "AOC-001",
+        "pullRequestUrl": "https://github.com/example/agentsofcode/issues/105",
+        "status": "queued",
+        "notes": "Issue URLs must not pass PR URL validation."
+      },
+      "expectedErrors": {
+        "pullRequestUrl": "Pull request URL must match https://github.com/.../pull/..."
+      }
+    },
+    {
+      "name": "unsupported-status",
+      "input": {
+        "engineerName": "engineer-epsilon",
+        "challengeIssue": "AOC-001",
+        "pullRequestUrl": "https://github.com/example/agentsofcode/pull/106",
+        "status": "merged",
+        "notes": "Only the four documented statuses are allowed."
+      },
+      "expectedErrors": {
+        "status": "Status must be queued, in_review, accepted, or rejected."
+      }
+    }
+  ],
+  "expectedOrdering": "createdAt-descending"
+}

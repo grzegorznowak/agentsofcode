@@ -1,0 +1,66 @@
+{
+  "issue": "AOC-003",
+  "contract": "ReviewScorecard",
+  "examples": [
+    {
+      "name": "clean-pass",
+      "runId": "run-alpha-001",
+      "pullRequestUrl": "https://github.com/example/agentsofcode/pull/201",
+      "reviewArtifactPath": "fixtures/sample-inputs/archive/aoc-003-clean-review.md",
+      "checkResults": [
+        {
+          "name": "ci",
+          "status": "passing",
+          "requiredForDisposition": true
+        },
+        {
+          "name": "cure-review",
+          "status": "passing",
+          "requiredForDisposition": true
+        }
+      ],
+      "acceptanceCoverageNotes": "All acceptance criteria are mapped to implementation and test evidence.",
+      "expectedDisposition": "pass"
+    },
+    {
+      "name": "blocking-fail",
+      "runId": "run-beta-001",
+      "pullRequestUrl": "https://github.com/example/agentsofcode/pull/202",
+      "reviewArtifactPath": "fixtures/sample-inputs/archive/aoc-003-blocking-review.md",
+      "checkResults": [
+        {
+          "name": "ci",
+          "status": "passing",
+          "requiredForDisposition": true
+        },
+        {
+          "name": "cure-review",
+          "status": "failing",
+          "requiredForDisposition": true
+        }
+      ],
+      "acceptanceCoverageNotes": "Persistence behavior is not demonstrated for server restarts.",
+      "expectedDisposition": "fail"
+    },
+    {
+      "name": "pending-follow-up",
+      "runId": "run-gamma-001",
+      "pullRequestUrl": "https://github.com/example/agentsofcode/pull/203",
+      "reviewArtifactPath": "fixtures/sample-inputs/archive/aoc-003-missing-sections-review.md",
+      "checkResults": [
+        {
+          "name": "ci",
+          "status": "pending",
+          "requiredForDisposition": true
+        },
+        {
+          "name": "visual-smoke",
+          "status": "skipped",
+          "requiredForDisposition": false
+        }
+      ],
+      "acceptanceCoverageNotes": "One required check is still pending, so the result cannot pass yet.",
+      "expectedDisposition": "needs_follow_up"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "@agentsofcode/content",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@agentsofcode/contracts": "0.1.0",
+    "@agentsofcode/directus": "0.1.0",
+    "@agentsofcode/domain": "0.1.0"
+  }
+}

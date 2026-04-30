@@ -1,0 +1,36 @@
+{
+  "name": "agentsofcode",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @agentsofcode/web",
+    "dev:stack": "docker compose -f infra/directus/docker-compose.yml up -d && tsx packages/seeding/scripts/wait-directus.ts && tsx packages/seeding/scripts/bootstrap-directus.ts seed-if-empty && DIRECTUS_URL=http://127.0.0.1:8055 DIRECTUS_SERVICE_TOKEN=agentsofcode-service-token npm run dev -w @agentsofcode/web",
+    "dev:reset": "docker compose -f infra/directus/docker-compose.yml up -d && tsx packages/seeding/scripts/wait-directus.ts && tsx packages/seeding/scripts/bootstrap-directus.ts reset && DIRECTUS_URL=http://127.0.0.1:8055 DIRECTUS_SERVICE_TOKEN=agentsofcode-service-token npm run dev -w @agentsofcode/web",
+    "build": "npm run build -w @agentsofcode/web",
+    "preview": "npm run preview -w @agentsofcode/web",
+    "check": "npm run check -w @agentsofcode/web",
+    "lint": "prettier --check .",
+    "format": "prettier --write .",
+    "test": "npm run test -w @agentsofcode/web",
+    "test:watch": "npm run test:watch -w @agentsofcode/web"
+  },
+  "overrides": {
+    "cookie": "^0.7.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "prettier": "^3.6.2",
+    "prettier-plugin-svelte": "^3.4.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.13"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "packId": "broken-pack",
+  "version": "1.0.0",
+  "title": "Broken Pack",
+  "challenges": [
+    {
+      "slug": "missing-comma"
+      "issue": "AOC-301"
+    }
+  ]
+}

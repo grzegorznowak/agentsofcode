@@ -1,0 +1,22 @@
+{
+  "issue": "AOC-003",
+  "contracts": ["SearchDocument", "SearchQuery", "SearchResult"],
+  "queries": [
+    {
+      "query": "run log",
+      "expectedKinds": ["challenge"],
+      "expectedIssues": ["AOC-002"]
+    },
+    {
+      "query": "locked",
+      "expectedKinds": ["challenge"],
+      "expectedIssues": ["AOC-003"]
+    },
+    {
+      "query": "",
+      "expectedKinds": [],
+      "expectedIssues": [],
+      "note": "Empty queries must not return the whole index."
+    }
+  ]
+}

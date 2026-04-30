@@ -1,0 +1,24 @@
+[
+  {
+    "id": 42,
+    "title": "Add durable run history",
+    "author": "engineer-alpha",
+    "challengeSlug": "challenge-ladder-filter",
+    "risk": "medium",
+    "checks": [
+      { "label": "ci", "state": "passing" },
+      { "label": "review", "state": "pending" }
+    ]
+  },
+  {
+    "id": 43,
+    "title": "Add run log persistence",
+    "author": "engineer-beta",
+    "challengeSlug": "run-log",
+    "risk": "high",
+    "checks": [
+      { "label": "ci", "state": "failing" },
+      { "label": "review", "state": "pending" }
+    ]
+  }
+]

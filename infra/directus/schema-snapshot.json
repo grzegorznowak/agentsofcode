@@ -1,0 +1,23 @@
+{
+  "collections": [
+    "scenario_packs",
+    "challenges",
+    "scenario_data_contracts",
+    "data_field_contracts",
+    "quality_gates",
+    "pull_request_snapshots"
+  ],
+  "sourceOfTruth": "fixtures/*.json",
+  "runtimeAccess": {
+    "directusUrlEnv": "DIRECTUS_URL",
+    "serviceTokenEnv": "DIRECTUS_SERVICE_TOKEN",
+    "defaultLocalServiceToken": "agentsofcode-service-token",
+    "browserAccess": "forbidden"
+  },
+  "notes": [
+    "Directus is mandatory runtime infrastructure for the SvelteKit app.",
+    "Local Directus uses SQLite under infra/directus/database.",
+    "Schema is applied by packages/seeding/scripts/bootstrap-directus.ts.",
+    "Seed data is copied from fixtures/default-scenario-pack.json and fixtures/sample-pull-requests.json."
+  ]
+}

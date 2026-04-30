@@ -1,0 +1,18 @@
+{
+  "issue": "AOC-001",
+  "contract": "ChallengeFilterState",
+  "modes": ["all", "available", "locked"],
+  "initialMode": "all",
+  "examples": [
+    {
+      "mode": "available",
+      "visibleStatuses": ["available"],
+      "hiddenStatuses": ["locked"]
+    },
+    {
+      "mode": "locked",
+      "visibleStatuses": ["locked"],
+      "hiddenStatuses": ["available"]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+node_modules/
+apps/*/node_modules/
+.svelte-kit/
+apps/*/.svelte-kit/
+.vite/
+.vite-temp/
+build/
+dist/
+coverage/
+package-lock.json
+infra/directus/database/
+infra/directus/uploads/

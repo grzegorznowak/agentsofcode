@@ -1,0 +1,25 @@
+{
+  "packId": "advanced-agent-workflows",
+  "version": "1.2.0",
+  "title": "Advanced Agent Workflows",
+  "challenges": [
+    {
+      "slug": "triage-inbox",
+      "issue": "AOC-101",
+      "title": "Triage Inbox",
+      "difficulty": "warmup",
+      "summary": "Group incoming review requests by risk and missing evidence.",
+      "productGoal": "A benchmark operator can see which incoming PRs need more context before review.",
+      "reviewFocus": ["data modeling", "filter behavior", "empty states"]
+    },
+    {
+      "slug": "evidence-map",
+      "issue": "AOC-102",
+      "title": "Evidence Map",
+      "difficulty": "working",
+      "summary": "Map acceptance criteria to files, tests, and CURe findings.",
+      "productGoal": "A reviewer can inspect which acceptance criteria are backed by implementation evidence.",
+      "reviewFocus": ["traceability", "cross-route state", "validation"]
+    }
+  ]
+}
