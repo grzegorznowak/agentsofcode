@@ -2,6 +2,9 @@
 
 Agents of Code is a compact full-stack benchmark for **evaluating agentic coding workflows.** It works like a small Advent of Code ladder: each issue describes one feature assignment, an engineer takes it on in a pull request, and the operator reviews the final PR with [CURe](https://github.com/grzegorznowak/CURe).
 
+I.e., when you have successfully passed a task, you are more than welcome to share your workflow and I will put it up in this very README file for future generations of agenticoders.
+If you don't, that is still a useful signal: maybe the workflow needs tuning, maybe the task is underspecified, or maybe my contraption is simply rubbish. Which I won't even try defending.
+
 The architecture is intentionally very much vibbed and a little more elaborate than a tiny demo app needs. Real engineering work often starts with an application that already has too many moving parts, a half-reasonable data model, and some decisions that feel more rushed than designed. This setup gives strong engineers that same texture in a controlled form: tame the system, respect the boundaries, and make the smallest coherent change that solves the assignment.
 
 ## Assignment Model
